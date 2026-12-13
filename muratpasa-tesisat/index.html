@@ -3,104 +3,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
 <title>Muratpaşa Tesisat | Tesisatçı Muratpaşa Antalya</title>
-<meta name="description" content="Muratpaşa Tesisat - Muratpaşa / Antalya - güvenilir Tesisatçı. Hemen arayın: 0542 489 10 65">
+<meta name="description" content="Muratpaşa Tesisat — Muratpaşa / Antalya Tesisatçı. Hemen arayın: 0542 489 10 65">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--c1:#0b3b8c;--c2:#0e7490;--ac:#0ea5e9}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+  .bg-c1{background:var(--c1)} .text-c1{color:var(--c1)} .text-ac{color:var(--ac)} .bg-ac{background:var(--ac)}
+  .hero{background:radial-gradient(circle at 85% 15%,color-mix(in srgb,var(--ac) 35%,transparent),transparent 45%),radial-gradient(circle at 10% 90%,color-mix(in srgb,var(--c2) 70%,transparent),transparent 55%),linear-gradient(135deg,var(--c1),var(--c2))}
+  .grid-bg{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px}
+  .glass{background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18)}
+  .pulse{animation:pulse 2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+  .float{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}
+  .rv{opacity:0;transform:translateY(24px);transition:all .7s ease}.rv.on{opacity:1;transform:none}
+  .card{transition:all .3s ease}.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -18px rgba(15,23,42,.35)}
+  details summary::-webkit-details-marker{display:none}
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 pb-24 md:pb-0">
+<body class="bg-slate-50 text-slate-800 pb-20 md:pb-0 antialiased">
 
-<!-- ÜST SABİT BAR -->
-<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-  <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-    <div>
-      <div class="font-extrabold text-lg leading-tight">Muratpaşa Tesisat</div>
-      <div class="text-xs text-slate-500">Tesisatçı · Muratpaşa / Antalya</div>
-    </div>
-    <div class="flex gap-2">
-      <a href="tel:+905424891065" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold px-4 py-2 rounded-lg">📞 Hemen Ara</a>
-      <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="hidden sm:inline-block bg-green-600 hover:bg-green-700 text-white text-sm font-bold px-4 py-2 rounded-lg">💬 WhatsApp</a>
+<header class="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200/70">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+    <a href="#" class="flex items-center gap-3 min-w-0">
+      <span class="w-10 h-10 shrink-0 rounded-xl bg-c1 text-white grid place-items-center text-xl shadow">🔧</span>
+      <span class="min-w-0"><span class="block font-extrabold leading-tight truncate">Muratpaşa Tesisat</span><span class="block text-xs text-slate-500 truncate">Tesisatçı · Muratpaşa</span></span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-semibold text-slate-600">
+      <a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl Çalışırız</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="flex gap-2 shrink-0">
+      <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="hidden sm:inline-flex items-center bg-green-500 hover:bg-green-600 text-white text-sm font-bold px-4 py-2.5 rounded-xl">💬 WhatsApp</a>
+      <a href="tel:+905424891065" class="inline-flex items-center gap-1 bg-c1 text-white text-sm font-bold px-4 py-2.5 rounded-xl">📞 Hemen Ara</a>
     </div>
   </div>
 </header>
 
-<!-- GİRİŞ -->
-<section class="bg-gradient-to-br from-blue-900 to-blue-700 text-white">
-  <div class="max-w-5xl mx-auto px-4 py-14 md:py-20">
-    <span class="inline-block bg-white/15 text-xs font-semibold px-3 py-1 rounded-full mb-4">⭐ Muratpaşa ve tüm Antalya'ya hizmet</span>
-    <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">Muratpaşa ve çevresinde güvenilir Tesisatçı: Muratpaşa Tesisat</h1>
-    <p class="text-lg text-blue-100 mb-8 max-w-2xl">Hızlı dönüş, net fiyat, işini bilen ekip. Bir telefonla bilgi alın, aynı gün planlayalım.</p>
-    <div class="flex flex-col sm:flex-row gap-3">
-      <a href="tel:+905424891065" class="bg-white text-blue-800 font-bold text-center px-6 py-4 rounded-xl text-lg">📞 0542 489 10 65</a>
-      <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="bg-green-500 hover:bg-green-600 font-bold text-center px-6 py-4 rounded-xl text-lg">💬 WhatsApp'tan Yaz</a>
+<section class="hero text-white pt-16 relative overflow-hidden">
+  <div class="absolute inset-0 grid-bg"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-14 md:py-24 grid md:grid-cols-5 gap-10 items-center">
+    <div class="md:col-span-3">
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <span class="glass text-xs font-bold px-3 py-1.5 rounded-full">⭐ 4.8 Google puanı · 52 yorum</span>
+        <span class="glass text-xs font-semibold px-3 py-1.5 rounded-full">🕒 7/24 Açık</span>
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight mb-5">Muratpaşa'da su kaçağına, tıkanıklığa <span class='text-sky-300'>hızlı çözüm</span></h1>
+      <p class="text-lg md:text-xl text-white/80 mb-8 max-w-xl">Kırmadan tespit, temiz işçilik, net fiyat. Bir telefonla ustanız yolda.</p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="tel:+905424891065" class="pulse bg-white text-slate-900 font-extrabold text-center px-7 py-4 rounded-2xl text-lg shadow-xl">📞 0542 489 10 65</a>
+        <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="bg-green-500 hover:bg-green-600 font-extrabold text-center px-7 py-4 rounded-2xl text-lg shadow-xl">💬 WhatsApp'tan Yaz</a>
+      </div>
+      <p class="mt-5 text-sm text-white/75">✓ Ücretsiz bilgi &nbsp; ✓ Net fiyat &nbsp; ✓ Muratpaşa ve tüm Antalya</p>
+    </div>
+    <div class="md:col-span-2 float hidden md:block">
+      <div class="glass rounded-3xl p-6 shadow-2xl">
+        <div class="flex items-center gap-4 mb-5">
+          <span class="w-14 h-14 rounded-2xl bg-white text-3xl grid place-items-center">🔧</span>
+          <div><div class="font-extrabold text-lg leading-tight">Muratpaşa Tesisat</div><div class="text-white/70 text-sm">Muratpaşa, Antalya</div></div>
+        </div>
+        <div class="bg-white text-slate-900 rounded-2xl p-4 mb-4 flex items-center justify-between"><div><div class="text-3xl font-extrabold">4.8</div><div class="text-amber-500">★★★★★</div></div><div class="text-right text-sm text-slate-500">52 Google<br>yorumu</div></div>
+        <div class="space-y-2.5 text-sm">
+          <div class="bg-white/10 rounded-xl px-4 py-3">⚡ Aynı gün dönüş</div>
+          <div class="bg-white/10 rounded-xl px-4 py-3">🛡️ İşinin arkasında duran ekip</div>
+          <div class="bg-white/10 rounded-xl px-4 py-3">💳 Sürpriz fiyat yok</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- GÜVEN -->
-<section class="max-w-5xl mx-auto px-4 -mt-8">
-  <div class="grid grid-cols-3 gap-3 bg-white rounded-2xl shadow-lg p-5 text-center">
-    <div><div class="text-2xl">⚡</div><div class="font-bold text-sm">Hızlı Dönüş</div></div>
-    <div><div class="text-2xl">🛡️</div><div class="font-bold text-sm">Güvenilir Hizmet</div></div>
-    <div><div class="text-2xl">💰</div><div class="font-bold text-sm">Net Fiyat</div></div>
+<section class="max-w-6xl mx-auto px-4 -mt-10 relative z-10">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+    <div class="bg-white rounded-2xl shadow-lg border border-slate-100 p-5 text-center"><div class="text-2xl md:text-3xl font-extrabold text-c1">4.8 ★</div><div class="text-xs md:text-sm text-slate-500 mt-1">Google puanı</div></div>
+    <div class="bg-white rounded-2xl shadow-lg border border-slate-100 p-5 text-center"><div class="text-2xl md:text-3xl font-extrabold text-c1">52+</div><div class="text-xs md:text-sm text-slate-500 mt-1">Mutlu müşteri yorumu</div></div>
+    <div class="bg-white rounded-2xl shadow-lg border border-slate-100 p-5 text-center"><div class="text-2xl md:text-3xl font-extrabold text-c1">7/24</div><div class="text-xs md:text-sm text-slate-500 mt-1">Ulaşılabilirlik</div></div>
+    <div class="bg-white rounded-2xl shadow-lg border border-slate-100 p-5 text-center"><div class="text-2xl md:text-3xl font-extrabold text-c1">Muratpaşa</div><div class="text-xs md:text-sm text-slate-500 mt-1">ve tüm Antalya</div></div>
   </div>
 </section>
 
-<!-- HİZMETLER -->
-<section class="max-w-5xl mx-auto px-4 py-14">
-  <h2 class="text-2xl md:text-3xl font-extrabold mb-2">Hizmetlerimiz</h2>
-  <p class="text-slate-500 mb-8">Muratpaşa ve çevresinde sunduğumuz başlıca hizmetler</p>
-  <div class="grid sm:grid-cols-2 gap-4">
-    <div class="bg-white rounded-xl border border-slate-200 p-5 flex gap-4 items-start"><div class="text-2xl">✅</div><div><div class="font-bold">7/24 acil tesisat</div><div class="text-sm text-slate-500">Bilgi ve fiyat için hemen ulaşın.</div></div></div>
-    <div class="bg-white rounded-xl border border-slate-200 p-5 flex gap-4 items-start"><div class="text-2xl">✅</div><div><div class="font-bold">Su kaçağı tespiti</div><div class="text-sm text-slate-500">Bilgi ve fiyat için hemen ulaşın.</div></div></div>
-    <div class="bg-white rounded-xl border border-slate-200 p-5 flex gap-4 items-start"><div class="text-2xl">✅</div><div><div class="font-bold">Banyo ve mutfak tesisatı</div><div class="text-sm text-slate-500">Bilgi ve fiyat için hemen ulaşın.</div></div></div>
-    <div class="bg-white rounded-xl border border-slate-200 p-5 flex gap-4 items-start"><div class="text-2xl">✅</div><div><div class="font-bold">Komple tesisat yenileme</div><div class="text-sm text-slate-500">Bilgi ve fiyat için hemen ulaşın.</div></div></div>
+<section id="hizmetler" class="max-w-6xl mx-auto px-4 py-20">
+  <div class="rv text-center max-w-2xl mx-auto mb-12">
+    <span class="text-ac font-bold text-sm uppercase tracking-widest">Hizmetlerimiz</span>
+    <h2 class="text-3xl md:text-4xl font-extrabold mt-2">İhtiyacınız ne olursa olsun, çözüm bizde</h2>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="rv card bg-white rounded-3xl border border-slate-200 p-7"><div class="w-12 h-12 rounded-2xl bg-slate-100 grid place-items-center text-2xl mb-5">🔧</div><h3 class="font-extrabold text-lg mb-2">7/24 acil tesisat</h3><p class="text-slate-500 text-sm mb-4">Muratpaşa ve çevresinde hızlı, garantili hizmet.</p><a href="https://wa.me/905424891065?text=Merhaba%2C%207/24%20acil%20tesisat%20i%C3%A7in%20bilgi%20almak%20istiyorum." class="text-c1 font-bold text-sm">Fiyat sor →</a></div>
+    <div class="rv card bg-white rounded-3xl border border-slate-200 p-7"><div class="w-12 h-12 rounded-2xl bg-slate-100 grid place-items-center text-2xl mb-5">🔧</div><h3 class="font-extrabold text-lg mb-2">Su kaçağı tespiti</h3><p class="text-slate-500 text-sm mb-4">Muratpaşa ve çevresinde hızlı, garantili hizmet.</p><a href="https://wa.me/905424891065?text=Merhaba%2C%20Su%20ka%C3%A7a%C4%9F%C4%B1%20tespiti%20i%C3%A7in%20bilgi%20almak%20istiyorum." class="text-c1 font-bold text-sm">Fiyat sor →</a></div>
+    <div class="rv card bg-white rounded-3xl border border-slate-200 p-7"><div class="w-12 h-12 rounded-2xl bg-slate-100 grid place-items-center text-2xl mb-5">🔧</div><h3 class="font-extrabold text-lg mb-2">Banyo ve mutfak tesisatı</h3><p class="text-slate-500 text-sm mb-4">Muratpaşa ve çevresinde hızlı, garantili hizmet.</p><a href="https://wa.me/905424891065?text=Merhaba%2C%20Banyo%20ve%20mutfak%20tesisat%C4%B1%20i%C3%A7in%20bilgi%20almak%20istiyorum." class="text-c1 font-bold text-sm">Fiyat sor →</a></div>
+    <div class="rv card bg-white rounded-3xl border border-slate-200 p-7"><div class="w-12 h-12 rounded-2xl bg-slate-100 grid place-items-center text-2xl mb-5">🔧</div><h3 class="font-extrabold text-lg mb-2">Komple tesisat yenileme</h3><p class="text-slate-500 text-sm mb-4">Muratpaşa ve çevresinde hızlı, garantili hizmet.</p><a href="https://wa.me/905424891065?text=Merhaba%2C%20Komple%20tesisat%20yenileme%20i%C3%A7in%20bilgi%20almak%20istiyorum." class="text-c1 font-bold text-sm">Fiyat sor →</a></div>
+
   </div>
 </section>
 
-<!-- NEDEN BİZ -->
-<section class="bg-white border-y border-slate-200">
-  <div class="max-w-5xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10 items-center">
-    <div>
-      <h2 class="text-2xl md:text-3xl font-extrabold mb-4">Neden Muratpaşa Tesisat?</h2>
-      <ul class="space-y-3">
-        <li class="flex gap-3"><span class="text-green-600 font-bold">✔</span>Telefonla ve WhatsApp'tan hemen ulaşılır</li>
-        <li class="flex gap-3"><span class="text-green-600 font-bold">✔</span>İşe başlamadan önce net bilgi ve fiyat</li>
-        <li class="flex gap-3"><span class="text-green-600 font-bold">✔</span>Muratpaşa bölgesinde yerel, tanınan işletme</li>
-        <li class="flex gap-3"><span class="text-green-600 font-bold">✔</span>Temiz, düzenli ve zamanında iş</li>
-      </ul>
-    </div>
-    <div class="bg-blue-50 rounded-2xl p-6">
-      <div class="text-yellow-500 text-xl mb-2">★★★★★</div>
-      <p class="italic text-slate-600 mb-3">"Müşteri yorumları buraya eklenecek."</p>
-      <p class="text-xs text-slate-400">Google yorumlarınız buraya bağlanabilir.</p>
+<section id="nasil" class="bg-white border-y border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 py-20">
+    <div class="rv text-center mb-12"><span class="text-ac font-bold text-sm uppercase tracking-widest">3 Adımda</span><h2 class="text-3xl md:text-4xl font-extrabold mt-2">Nasıl çalışırız?</h2></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rv card rounded-3xl p-8 bg-slate-50 border border-slate-200"><div class="w-12 h-12 rounded-2xl bg-c1 text-white font-extrabold grid place-items-center text-xl mb-5">1</div><h3 class="font-extrabold text-xl mb-2">Bize ulaşın</h3><p class="text-slate-600">Arayın ya da WhatsApp'tan fotoğraf gönderin, durumu hemen anlayalım.</p></div>
+      <div class="rv card rounded-3xl p-8 bg-slate-50 border border-slate-200"><div class="w-12 h-12 rounded-2xl bg-c1 text-white font-extrabold grid place-items-center text-xl mb-5">2</div><h3 class="font-extrabold text-xl mb-2">Net fiyat alın</h3><p class="text-slate-600">İşe başlamadan önce ne yapılacağını ve fiyatı açıkça söyleriz.</p></div>
+      <div class="rv card rounded-3xl p-8 bg-slate-50 border border-slate-200"><div class="w-12 h-12 rounded-2xl bg-c1 text-white font-extrabold grid place-items-center text-xl mb-5">3</div><h3 class="font-extrabold text-xl mb-2">İş tamam</h3><p class="text-slate-600">Temiz, düzenli ve zamanında teslim. Sonrasında da yanınızdayız.</p></div>
     </div>
   </div>
 </section>
 
-<!-- KONUM -->
-<section class="max-w-5xl mx-auto px-4 py-14">
-  <h2 class="text-2xl md:text-3xl font-extrabold mb-6">Konum</h2>
-  <div class="rounded-2xl overflow-hidden shadow">
-    <iframe class="w-full h-72" loading="lazy" src="https://maps.google.com/maps?q=Muratpa%C5%9Fa%20Tesisat%20Muratpa%C5%9Fa%20Antalya&output=embed"></iframe>
+<section class="max-w-6xl mx-auto px-4 py-20"><div class="rv rounded-3xl bg-white border border-slate-200 p-8 md:p-12 grid md:grid-cols-3 gap-8 items-center"><div class="text-center"><div class="text-7xl font-extrabold text-c1">4.8</div><div class="text-amber-400 text-2xl">★★★★★</div><div class="text-slate-500 mt-1">52 Google yorumu</div></div><div class="md:col-span-2"><h2 class="text-3xl font-extrabold mb-3">Müşterilerimiz bizi anlatıyor</h2><p class="text-slate-600 mb-6">Muratpaşa Tesisat, Google'da 52 müşteri yorumuyla 4.8 puana sahip. Temiz işçilik, zamanında gelme ve dürüst fiyat en çok övülen konular.</p><a href="https://www.google.com/maps/place/?q=place_id:ChIJGUp3mySQwxQRLcO7vG6ilXM" target="_blank" class="inline-block bg-c1 text-white font-bold px-6 py-3 rounded-xl">Google yorumlarını oku →</a></div></div></section>
+
+<section id="sss" class="max-w-3xl mx-auto px-4 py-20">
+  <div class="rv text-center mb-10"><span class="text-ac font-bold text-sm uppercase tracking-widest">Merak edilenler</span><h2 class="text-3xl md:text-4xl font-extrabold mt-2">Sık sorulan sorular</h2></div>
+  <div class="space-y-3">
+    <details class="rv group bg-white border border-slate-200 rounded-2xl p-5"><summary class="font-bold cursor-pointer flex justify-between">Kırmadan su kaçağı tespiti yapıyor musunuz?<span class="text-c1 group-open:rotate-45 transition">+</span></summary><p class="text-slate-600 mt-3">Evet, cihazla tespit ederek gereksiz kırma yapmadan sorunu buluyoruz.</p></details>
+    <details class="rv group bg-white border border-slate-200 rounded-2xl p-5"><summary class="font-bold cursor-pointer flex justify-between">Acil durumda ne kadar sürede gelirsiniz?<span class="text-c1 group-open:rotate-45 transition">+</span></summary><p class="text-slate-600 mt-3">Muratpaşa ve çevresine genellikle aynı gün, çoğu zaman birkaç saat içinde ulaşıyoruz.</p></details>
+    <details class="rv group bg-white border border-slate-200 rounded-2xl p-5"><summary class="font-bold cursor-pointer flex justify-between">Fiyatı önceden öğrenebilir miyim?<span class="text-c1 group-open:rotate-45 transition">+</span></summary><p class="text-slate-600 mt-3">Evet. WhatsApp'tan fotoğraf gönderin, işe başlamadan önce net fiyat verelim.</p></details>
   </div>
 </section>
 
-<!-- SON ÇAĞRI -->
-<section class="bg-blue-900 text-white text-center">
-  <div class="max-w-3xl mx-auto px-4 py-14">
-    <h2 class="text-2xl md:text-3xl font-extrabold mb-3">Hemen bilgi alın</h2>
-    <p class="text-blue-100 mb-6">Arayın ya da WhatsApp'tan yazın, en kısa sürede dönelim.</p>
-    <a href="tel:+905424891065" class="inline-block bg-white text-blue-800 font-bold px-8 py-4 rounded-xl text-lg">📞 0542 489 10 65</a>
+<section id="iletisim" class="max-w-6xl mx-auto px-4 pb-20">
+  <div class="rv grid md:grid-cols-2 gap-6">
+    <div class="hero text-white rounded-3xl p-8 md:p-10 relative overflow-hidden">
+      <div class="absolute inset-0 grid-bg"></div>
+      <div class="relative">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-3">Hemen bilgi alın</h2>
+        <p class="text-white/80 mb-6">Arayın ya da yazın, en kısa sürede dönelim.</p>
+        <div class="space-y-3 mb-8 text-white/90">
+          <div>📍 Varlık Mah. Piri Reis Cd. 34/B, Muratpaşa</div><div>🕒 7/24 Açık</div><div>📞 0542 489 10 65</div>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="tel:+905424891065" class="bg-white text-slate-900 font-extrabold text-center px-6 py-4 rounded-2xl">📞 Hemen Ara</a>
+          <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="bg-green-500 font-extrabold text-center px-6 py-4 rounded-2xl">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="rounded-3xl overflow-hidden shadow-lg bg-slate-200">
+      <iframe class="w-full h-full min-h-[340px]" loading="lazy" src="https://maps.google.com/maps?q=Muratpa%C5%9Fa%20Tesisat%20Varl%C4%B1k%20Mah.%20Piri%20Reis%20Cd.%2034/B%2C%20Muratpa%C5%9Fa&output=embed"></iframe>
+    </div>
   </div>
 </section>
 
-<footer class="text-center text-xs text-slate-400 py-6">© Muratpaşa Tesisat · Muratpaşa, Antalya</footer>
+<footer class="border-t border-slate-200 bg-white">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row gap-2 justify-between text-sm text-slate-500">
+    <div>© 2026 Muratpaşa Tesisat · Muratpaşa, Antalya</div>
+    <div>Bu sayfa, Muratpaşa Tesisat için Atlas Studio tarafından hazırlanmış bir önizlemedir.</div>
+  </div>
+</footer>
 
-<!-- ALT SABİT BAR (mobil) -->
-<div class="fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 md:hidden shadow-2xl">
-  <a href="tel:+905424891065" class="bg-blue-700 text-white font-bold text-center py-4">📞 Hemen Ara</a>
-  <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="bg-green-600 text-white font-bold text-center py-4">💬 WhatsApp'tan Yaz</a>
+<div class="fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 gap-2 p-2 bg-white/95 backdrop-blur border-t border-slate-200 md:hidden">
+  <a href="tel:+905424891065" class="bg-c1 text-white font-extrabold text-center py-3.5 rounded-xl">📞 Hemen Ara</a>
+  <a href="https://wa.me/905424891065?text=Merhaba%20Muratpa%C5%9Fa%20Tesisat%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." class="bg-green-500 text-white font-extrabold text-center py-3.5 rounded-xl">💬 WhatsApp</a>
 </div>
 
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
