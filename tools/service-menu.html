@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Service price menu</title>
+<meta name="description" content="Price menu for tire shops, cleaners and handymen. Customers tick services on your website, see a starting price and text you."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site.css"></head><body>
+<nav><div class="in"><b><a href="index.html">Atlas Contractor Tools</a></b><a href="estimate.html">Estimates</a><a href="quote-widget.html">Instant quote</a><a href="service-menu.html" aria-current=page>Price menu</a><a href="review-card.html">Review cards</a><a href="index.html#pack">Office pack</a></div></nav>
+
+<main class="band"><div class="in"><h1>Service price menu</h1><p>For tire shops, cleaners, handymen and any trade with set prices. Customers tick what they need, see a starting price and text you the list.</p><div class="two"><form onsubmit="return false"><div class="g2"><label>Company<input id="n" value="Sample Tire Service"></label><label>Phone for texts<input id="p" value="(555) 010-0142"></label><label>Trip fee, $<input id="f" type="number" min="0" value="25"></label><label>Colour<input id="c" type="color" value="#ff6a13"></label></div><label>Services, one per line: name, price<textarea id="i" rows="7">Flat tire repair, 45
+Tire change, 60
+Jump start, 50
+Tire rotation, 40</textarea></label><p class="note">Sample prices, not market averages. Up to 30 services.</p><label>Key (after you order)<input id="k" autocomplete="off" placeholder="Leave empty to try it"></label>
+<label>Code for your website<textarea id="code" rows="5" readonly></textarea></label><div class="row"><button type="button" id="copy">Copy the code</button><a class="btn" data-pay="menu">Order by email, $15 a month</a></div><p class="note" id="msg" role="status"></p></form><div id="w" style="box-shadow:0 2px 18px #0003"></div></div></div></main>
+<footer><div class="in">Atlas Studio, a trade name of Atlas Bakery LLC. Questions: onurdurtas.studio@gmail.com</div></footer>
+<script src="keys.js"></script><script src="widget.js"></script><script src="site.js"></script><script>{
+const ids=['n','p','f','c','i','k'];keep('atlas-menu',()=>{const o=Object.fromEntries(ids.map(i=>[i,$(i).value]));atlasMenu($('w'),o);$('code').value='<iframe src="'+BASE+'menu.html?'+new URLSearchParams(o).toString().replace(/&/g,'&amp;')+'" title="Service price menu" style="width:100%;max-width:520px;height:560px;border:0"></iframe>'});
+document.querySelector('form').addEventListener('input',e=>e.target.id==='code'&&e.stopPropagation());
+$('copy').onclick=()=>navigator.clipboard.writeText($('code').value).then(()=>$('msg').textContent='Copied.',()=>{$('code').select();$('msg').textContent='Select the code and copy it.'});}</script></body></html>
