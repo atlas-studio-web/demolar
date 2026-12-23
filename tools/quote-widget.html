@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Instant roof quote</title>
+<meta name="description" content="Setup page for an instant roof price calculator that contractors add to their website. Set your rates and colour, try the live preview and copy the embed code. Also called a roofing cost calculator widget."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site.css"></head><body>
+<nav><div class="in"><b><a href="index.html">Atlas Contractor Tools</a></b><a href="estimate.html">Estimates</a><a href="quote-widget.html" aria-current=page>Instant quote</a><a href="review-card.html">Review cards</a><a href="index.html#pack">Office pack</a></div></nav>
+
+<main class="band"><div class="in"><h1>Instant quote for your website</h1><p>Set your own prices per square (100 sq ft). The preview is live, so try it as a customer would.</p><div class="two"><form onsubmit="return false"><div class="g2"><label>Company<input id="n" value="Sample Roofing Co."></label><label>Phone for texts<input id="p" value="(555) 010-0142"></label><label>Shingles, $ per square<input id="a" type="number" min="0" value="450"></label><label>Metal, $ per square<input id="b" type="number" min="0" value="950"></label><label>Flat roof, $ per square<input id="d" type="number" min="0" value="600"></label><label>Brand colour<input id="c" type="color" value="#ff6a13"></label></div><p class="note">Sample prices, not market averages. Use 0 to hide a material. The range shown is 10% below to 15% above your rate.</p>
+<label>Code for your website<textarea id="code" rows="5" readonly></textarea></label><div class="row"><button type="button" id="copy">Copy the code</button><a class="btn" data-pay="widget">Start for $15 a month</a></div><p class="note" id="msg" role="status"></p></form><div id="w" style="box-shadow:0 2px 18px #0003"></div></div></div></main>
+<footer><div class="in">Atlas Studio, a trade name of Atlas Bakery LLC. Questions: onurdurtas.studio@gmail.com</div></footer>
+<script src="widget.js"></script><script src="site.js"></script><script>{
+const ids=['n','p','a','b','d','c'];keep('atlas-widget',()=>{const o=Object.fromEntries(ids.map(i=>[i,$(i).value]));atlasWidget($('w'),o);$('code').value='<iframe src="'+BASE+'widget.html?'+new URLSearchParams(o).toString().replace(/&/g,'&amp;')+'" title="Roof price calculator" style="width:100%;max-width:520px;height:560px;border:0"></iframe>'});
+document.querySelector('form').addEventListener('input',e=>e.target.id==='code'&&e.stopPropagation());
+$('copy').onclick=()=>navigator.clipboard.writeText($('code').value).then(()=>$('msg').textContent='Copied.',()=>{$('code').select();$('msg').textContent='Select the code and copy it.'});}</script></body></html>
